@@ -1,0 +1,15 @@
+for _ in range(int(input())):
+    x=[int(i) for i in input().split()]
+    n=x[0]
+    k=x[1]
+    y=input().split()
+    L=[0]
+    ans=0
+    rems=[0 for i in range(k)]
+    for i in y:
+        L.append((L[-1]+int(i))%k)
+    for i in range(k+1, n+1):
+        rems[L[i-k-1]]+=1
+        ans+=rems[L[i]]
+    print(ans)
+        
