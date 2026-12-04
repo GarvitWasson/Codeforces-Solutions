@@ -1,0 +1,31 @@
+for _ in range(int(input())):
+    L=[int(i) for i in input().split()]
+    s=input()
+    np=s.count("+")
+    nm=L[2]-np
+    n1=L[0]
+    n2=L[1]
+    ma=n1+n2
+    for i in range(L[2]):
+        if s[i]=="+":
+            if n2>0:
+                n2+=1
+            else:
+                n1-=1
+                n2+=1
+            if n1+n2>ma:
+                ma=n1+n2
+        else:
+            if n2>1:
+                n2-=1
+                n1+=1
+            else:
+                if n1>0:
+                    n1-=1
+                else:
+                    n2-=1
+                    n1+=1
+                    
+ 
+    print(ma)
+        
