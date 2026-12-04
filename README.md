@@ -6,25 +6,33 @@
 
 | Total Problems | Topics |
 |---|---|
-| 16 | 11 |
+| 31 | 13 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [brute force](#brute-force) (3)
-- [constructive algorithms](#constructive-algorithms) (2)
+- [Uncategorized](#uncategorized) (1)
+- [brute force](#brute-force) (5)
+- [constructive algorithms](#constructive-algorithms) (3)
 - [dp](#dp) (1)
-- [games](#games) (3)
-- [greedy](#greedy) (2)
-- [implementation](#implementation) (6)
-- [math](#math) (6)
-- [number theory](#number-theory) (1)
-- [sortings](#sortings) (2)
-- [strings](#strings) (2)
-- [two pointers](#two-pointers) (2)
+- [games](#games) (4)
+- [geometry](#geometry) (1)
+- [greedy](#greedy) (12)
+- [implementation](#implementation) (9)
+- [math](#math) (12)
+- [number theory](#number-theory) (3)
+- [sortings](#sortings) (4)
+- [strings](#strings) (4)
+- [two pointers](#two-pointers) (3)
 
 ---
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2269C | [K Is Important](https://codeforces.com/contest/2269/problem/C) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2269/C%20-%20K%20Is%20Important/solution.txt) |
 
 ### brute force
 
@@ -33,12 +41,15 @@
 | 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.txt) |
 | 2257A | [Creating Abbreviations](https://codeforces.com/contest/2257/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2257/A%20-%20Creating%20Abbreviations/solution.py) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.py) |
+| 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.txt) |
+| 2269B | [KiaKio and Squared Numbers](https://codeforces.com/contest/2269/problem/B) | 1000 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2269/B%20-%20KiaKio%20and%20Squared%20Numbers/solution.txt) |
 
 ### constructive algorithms
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2185A | [Perfect Root](https://codeforces.com/contest/2185/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2185/A%20-%20Perfect%20Root/solution.py) |
+| 2218C | [The 67th Permutation Problem](https://codeforces.com/contest/2218/problem/C) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/C%20-%20The%2067th%20Permutation%20Problem/solution.txt) |
 | 2263B | [Min Matrices](https://codeforces.com/contest/2263/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2263/B%20-%20Min%20Matrices/solution.txt) |
 
 ### dp
@@ -53,14 +64,31 @@
 |---|---------|------------|----------|
 | 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.txt) |
 | 2263A | [Min Max Game](https://codeforces.com/contest/2263/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2263/A%20-%20Min%20Max%20Game/solution.txt) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
 | 2292D | [Unexpected Precipitation](https://codeforces.com/contest/2292/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2292/D%20-%20Unexpected%20Precipitation/solution.cpp) |
+
+### geometry
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2275A | [In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2275/A%20-%20In%20Search%20of%20Convenience/solution.txt) |
 
 ### greedy
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2185B | [Prefix Max](https://codeforces.com/contest/2185/problem/B) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2185/B%20-%20Prefix%20Max/solution.py) |
+| 2218B | [The 67th 6-7 Integer Problem](https://codeforces.com/contest/2218/problem/B) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/B%20-%20The%2067th%206-7%20Integer%20Problem/solution.txt) |
+| 2218C | [The 67th Permutation Problem](https://codeforces.com/contest/2218/problem/C) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/C%20-%20The%2067th%20Permutation%20Problem/solution.txt) |
+| 2254C1 | [Marenol (easy version)](https://codeforces.com/contest/2254/problem/C1) | 1000 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/C1%20-%20Marenol%20(easy%20version)/solution.txt) |
+| 2254C2 | [Marenol (hard version)](https://codeforces.com/contest/2254/problem/C2) | 1200 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/C2%20-%20Marenol%20(hard%20version)/solution.txt) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.py) |
+| 2266A | [Good Contest](https://codeforces.com/contest/2266/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2266/A%20-%20Good%20Contest/solution.txt) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
+| 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | 1000 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.txt) |
+| 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.txt) |
+| 2267C | [GCD Treasury](https://codeforces.com/contest/2267/problem/C) | 1200 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2267/C%20-%20GCD%20Treasury/solution.txt) |
+| 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.txt) |
 
 ### implementation
 
@@ -72,6 +100,9 @@
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/B%20-%20Evanescent/solution.txt) |
 | 2256B | [Domino Tiles](https://codeforces.com/contest/2256/problem/B) | 1000 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2256/B%20-%20Domino%20Tiles/solution.py) |
 | 2260A | [Monocarp's Contest](https://codeforces.com/contest/2260/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2260/A%20-%20Monocarp's%20Contest/solution.py) |
+| 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
+| 2269B | [KiaKio and Squared Numbers](https://codeforces.com/contest/2269/problem/B) | 1000 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2269/B%20-%20KiaKio%20and%20Squared%20Numbers/solution.txt) |
+| 2275A | [In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2275/A%20-%20In%20Search%20of%20Convenience/solution.txt) |
 
 ### math
 
@@ -79,16 +110,24 @@
 |---|---------|------------|----------|
 | 2185A | [Perfect Root](https://codeforces.com/contest/2185/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2185/A%20-%20Perfect%20Root/solution.py) |
 | 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.txt) |
+| 2218B | [The 67th 6-7 Integer Problem](https://codeforces.com/contest/2218/problem/B) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/B%20-%20The%2067th%206-7%20Integer%20Problem/solution.txt) |
+| 2218C | [The 67th Permutation Problem](https://codeforces.com/contest/2218/problem/C) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/C%20-%20The%2067th%20Permutation%20Problem/solution.txt) |
 | 2256B | [Domino Tiles](https://codeforces.com/contest/2256/problem/B) | 1000 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2256/B%20-%20Domino%20Tiles/solution.py) |
 | 2257B | [Gigantomachy](https://codeforces.com/contest/2257/problem/B) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2257/B%20-%20Gigantomachy/solution.py) |
 | 2258A | [Odd Eraser](https://codeforces.com/contest/2258/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2258/A%20-%20Odd%20Eraser/solution.py) |
 | 2259B | [Minus Two](https://codeforces.com/contest/2259/problem/B) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2259/B%20-%20Minus%20Two/solution.py) |
+| 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.txt) |
+| 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
+| 2267C | [GCD Treasury](https://codeforces.com/contest/2267/problem/C) | 1200 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2267/C%20-%20GCD%20Treasury/solution.txt) |
+| 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.txt) |
 
 ### number theory
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2259B | [Minus Two](https://codeforces.com/contest/2259/problem/B) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2259/B%20-%20Minus%20Two/solution.py) |
+| 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.txt) |
+| 2267C | [GCD Treasury](https://codeforces.com/contest/2267/problem/C) | 1200 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2267/C%20-%20GCD%20Treasury/solution.txt) |
 
 ### sortings
 
@@ -96,6 +135,8 @@
 |---|---------|------------|----------|
 | 2185C | [Shifted MEX](https://codeforces.com/contest/2185/problem/C) | 900 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2185/C%20-%20Shifted%20MEX/solution.py) |
 | 2254A | [Riptide](https://codeforces.com/contest/2254/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/A%20-%20Riptide/solution.txt) |
+| 2254C2 | [Marenol (hard version)](https://codeforces.com/contest/2254/problem/C2) | 1200 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/C2%20-%20Marenol%20(hard%20version)/solution.txt) |
+| 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
 
 ### strings
 
@@ -103,6 +144,8 @@
 |---|---------|------------|----------|
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/B%20-%20Evanescent/solution.txt) |
 | 2257A | [Creating Abbreviations](https://codeforces.com/contest/2257/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2257/A%20-%20Creating%20Abbreviations/solution.py) |
+| 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | 1000 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.txt) |
+| 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.txt) |
 
 ### two pointers
 
@@ -110,6 +153,7 @@
 |---|---------|------------|----------|
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/B%20-%20Evanescent/solution.txt) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.py) |
+| 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
 
 ---
 
