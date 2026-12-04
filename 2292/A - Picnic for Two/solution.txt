@@ -1,0 +1,15 @@
+import math
+for _ in range(int(input())):
+    x=[int(i) for i in input().split()]
+    x1=math.gcd(x[0], x[1])
+    x2=math.gcd(x[0], x[2])
+    L1=[i for i in range(0, x[0], x1)]
+    L2=[i for i in range(0, x[0], x2)]
+    
+    
+    ans=0
+    for i in L1:
+        if i in L2:
+            ans+=1
+    print(ans)
+        
