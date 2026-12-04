@@ -1,0 +1,25 @@
+for i in range(int(input())):
+    n=int(input())
+    L=[int(i) for i in input().split()]
+    d={}
+    for i in range(len(L)):
+        k=L[i]
+        for _ in range(50):
+            s=0
+            while k>0:
+                r=k%10
+                s+=r*r
+                k//=10
+            k=s
+        if k in d:
+            d[k]+=1
+        else:
+            d[k]=1
+    ans=0
+    for j in d.values():
+        if j>1:
+            ans+=j*(j-1)//2
+    print(ans)
+            
+            
+        
