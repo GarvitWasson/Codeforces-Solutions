@@ -1,0 +1,10 @@
+for i in range(int(input())):
+    n=int(input())
+    x=[int(i) for i in input().split()]
+    ans=0
+    for i in range(n):
+        if i%2==0:
+            ans+=x[i]
+        else:
+            ans-=x[i]
+    print(ans)
