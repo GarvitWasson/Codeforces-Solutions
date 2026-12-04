@@ -1,0 +1,12 @@
+for _ in range(int(input())):
+    x=input()
+    c=1
+    if "101" in x:
+        c+=1
+    elif "010" in x:
+        c+=1
+    if "111" in x:
+        c+=1
+    elif "000" in x:
+        c+=1
+    print(c)
