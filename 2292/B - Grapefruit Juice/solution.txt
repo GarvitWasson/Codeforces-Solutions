@@ -1,0 +1,16 @@
+for _ in range(int(input())):
+    x=[int(i) for i in input().split()]
+    y=[int(i) for i in input().split()]
+ 
+    k=x[1]
+    p=x[2]
+ 
+    y.sort()
+    s=0
+    ans=0
+    for i in range(x[0]):
+        s+=y[i]
+        if (i+1)%k==0:
+            ans+=max(p, s)
+            s=0
+    print(ans+s)
