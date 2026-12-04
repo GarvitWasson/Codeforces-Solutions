@@ -1,0 +1,7 @@
+for I in range(int(input())):
+    n=int(input())
+    x=input().split()
+    if x.count("0")>x.count("1"):
+        print("Elsie")
+    else:
+        print("Bessie")
