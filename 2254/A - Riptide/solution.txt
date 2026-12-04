@@ -1,0 +1,11 @@
+t=int(input())
+for i in range(t):
+    x=input().split()
+    L=[int(i) for i in x]
+    L.sort()
+    c=0
+    while L[0]!=L[1] and L[1]!=L[2]:
+        L[0]+=1
+        L[2]-=1
+        c+=1
+    print(c)
