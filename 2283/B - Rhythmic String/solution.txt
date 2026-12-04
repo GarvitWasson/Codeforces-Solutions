@@ -1,0 +1,14 @@
+for _ in range(int(input())):
+    n=int(input())
+    L=[int(i) for i in input().split()]
+    ma=1
+    for i in L:
+        c=0
+        for j in L:
+            if j%i==0:
+                c+=1
+        if c>ma:
+            ma = c
+    print(n-ma)
+            
+ 
