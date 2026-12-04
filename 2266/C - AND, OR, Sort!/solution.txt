@@ -1,0 +1,21 @@
+for i in range(int(input())):
+    n=int(input())
+    s=input()
+    t0=s.count("0")
+    if s[0]=="1":
+        print(t0)
+    else:
+        c0=0
+        c1=0
+        mi=n
+        for x in range(n):
+            if s[x]=="1":
+                c1+=1
+            else:
+                c0+=1
+            val = c1+t0-c0
+            if val <mi:
+                mi= val
+        print(mi)
+            
+        
