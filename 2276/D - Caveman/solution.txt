@@ -1,0 +1,15 @@
+for _ in range(int(input())):
+    x=[int(i) for i in input().split()]
+    k=x[1]
+    n=x[0]
+    L=[0 for i in range(n)]
+    for i in range(k):
+        temp=[int(i) for i in input().split()]
+        L[temp[0]-1]+=1
+        L[temp[1]-1]+=1
+    if 0 in L:
+        print("Brain Melt")
+    elif k==n-1 and n-1 in L:
+        print(2)
+    else:
+        print("Many")
