@@ -1,0 +1,4 @@
+for _ in range(int(input())):
+    n=int(input())
+    L=input().split()
+    print(L.count("0") + L.count("-1")%2 * 2)
