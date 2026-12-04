@@ -6,28 +6,32 @@
 
 | Total Problems | Topics |
 |---|---|
-| 46 | 16 |
+| 60 | 20 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [Uncategorized](#uncategorized) (1)
-- [brute force](#brute-force) (7)
-- [constructive algorithms](#constructive-algorithms) (8)
+- [bitmasks](#bitmasks) (1)
+- [brute force](#brute-force) (9)
+- [combinatorics](#combinatorics) (1)
+- [constructive algorithms](#constructive-algorithms) (12)
 - [data structures](#data-structures) (1)
 - [dfs and similar](#dfs-and-similar) (2)
 - [dp](#dp) (2)
 - [games](#games) (5)
 - [geometry](#geometry) (1)
-- [greedy](#greedy) (18)
+- [graphs](#graphs) (1)
+- [greedy](#greedy) (26)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (12)
-- [math](#math) (21)
-- [number theory](#number-theory) (6)
-- [sortings](#sortings) (4)
-- [strings](#strings) (5)
-- [two pointers](#two-pointers) (3)
+- [implementation](#implementation) (15)
+- [interactive](#interactive) (1)
+- [math](#math) (23)
+- [number theory](#number-theory) (8)
+- [sortings](#sortings) (5)
+- [strings](#strings) (6)
+- [two pointers](#two-pointers) (4)
 
 ---
 
@@ -36,6 +40,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2269C | [K Is Important](https://codeforces.com/contest/2269/problem/C) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2269/C%20-%20K%20Is%20Important/solution.txt) |
+
+### bitmasks
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2283C | [Big XOR](https://codeforces.com/contest/2283/problem/C) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/C%20-%20Big%20XOR/solution.py) |
 
 ### brute force
 
@@ -48,6 +58,14 @@
 | 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.txt) |
 | 2269B | [KiaKio and Squared Numbers](https://codeforces.com/contest/2269/problem/B) | 1000 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2269/B%20-%20KiaKio%20and%20Squared%20Numbers/solution.txt) |
 | 2272A | [Maximize One MEX](https://codeforces.com/contest/2272/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2272/A%20-%20Maximize%20One%20MEX/solution.txt) |
+| 2280A | [Are They the Same?](https://codeforces.com/contest/2280/problem/A) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2280/A%20-%20Are%20They%20the%20Same%3F/solution.py) |
+| 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.txt) |
+
+### combinatorics
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2276D | [Caveman](https://codeforces.com/contest/2276/problem/D) | 1400 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/D%20-%20Caveman/solution.txt) |
 
 ### constructive algorithms
 
@@ -60,7 +78,11 @@
 | 2263B | [Min Matrices](https://codeforces.com/contest/2263/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2263/B%20-%20Min%20Matrices/solution.txt) |
 | 2271A | [Robot Odd Moves](https://codeforces.com/contest/2271/problem/A) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2271/A%20-%20Robot%20Odd%20Moves/solution.txt) |
 | 2272A | [Maximize One MEX](https://codeforces.com/contest/2272/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2272/A%20-%20Maximize%20One%20MEX/solution.txt) |
+| 2272B | [Frogs Jump](https://codeforces.com/contest/2272/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2272/B%20-%20Frogs%20Jump/solution.txt) |
 | 2277B | [Sequence Decreasing](https://codeforces.com/contest/2277/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2277/B%20-%20Sequence%20Decreasing/solution.txt) |
+| 2278B | [Stakes and Shapes](https://codeforces.com/contest/2278/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/B%20-%20Stakes%20and%20Shapes/solution.txt) |
+| 2278E | [Swap and Negate](https://codeforces.com/contest/2278/problem/E) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/E%20-%20Swap%20and%20Negate/solution.txt) |
+| 2283C | [Big XOR](https://codeforces.com/contest/2283/problem/C) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/C%20-%20Big%20XOR/solution.py) |
 
 ### data structures
 
@@ -98,10 +120,17 @@
 |---|---------|------------|----------|
 | 2275A | [In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2275/A%20-%20In%20Search%20of%20Convenience/solution.txt) |
 
+### graphs
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2276D | [Caveman](https://codeforces.com/contest/2276/problem/D) | 1400 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/D%20-%20Caveman/solution.txt) |
+
 ### greedy
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1119A | [Ilya and a Colorful Walk](https://codeforces.com/contest/1119/problem/A) | 1100 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/1119/A%20-%20Ilya%20and%20a%20Colorful%20Walk/solution.txt) |
 | 2185B | [Prefix Max](https://codeforces.com/contest/2185/problem/B) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2185/B%20-%20Prefix%20Max/solution.py) |
 | 2218B | [The 67th 6-7 Integer Problem](https://codeforces.com/contest/2218/problem/B) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/B%20-%20The%2067th%206-7%20Integer%20Problem/solution.txt) |
 | 2218C | [The 67th Permutation Problem](https://codeforces.com/contest/2218/problem/C) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/C%20-%20The%2067th%20Permutation%20Problem/solution.txt) |
@@ -117,9 +146,16 @@
 | 2267C | [GCD Treasury](https://codeforces.com/contest/2267/problem/C) | 1200 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2267/C%20-%20GCD%20Treasury/solution.txt) |
 | 2269A | [SauSaGe Bank](https://codeforces.com/contest/2269/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2269/A%20-%20SauSaGe%20Bank/solution.txt) |
 | 2272A | [Maximize One MEX](https://codeforces.com/contest/2272/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2272/A%20-%20Maximize%20One%20MEX/solution.txt) |
+| 2272B | [Frogs Jump](https://codeforces.com/contest/2272/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2272/B%20-%20Frogs%20Jump/solution.txt) |
 | 2276A | [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/A%20-%20Perfect%20Sandwiches/solution.txt) |
 | 2277A | [Subset Selecting](https://codeforces.com/contest/2277/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2277/A%20-%20Subset%20Selecting/solution.txt) |
 | 2277B | [Sequence Decreasing](https://codeforces.com/contest/2277/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2277/B%20-%20Sequence%20Decreasing/solution.txt) |
+| 2278B | [Stakes and Shapes](https://codeforces.com/contest/2278/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/B%20-%20Stakes%20and%20Shapes/solution.txt) |
+| 2278C | [Math and Physics](https://codeforces.com/contest/2278/problem/C) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/C%20-%20Math%20and%20Physics/solution.txt) |
+| 2278D | [Lock and Unlock](https://codeforces.com/contest/2278/problem/D) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/D%20-%20Lock%20and%20Unlock/solution.txt) |
+| 2278E | [Swap and Negate](https://codeforces.com/contest/2278/problem/E) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/E%20-%20Swap%20and%20Negate/solution.txt) |
+| 2283A | [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/A%20-%20Numbers%20on%20the%20Board/solution.txt) |
+| 2284A1 | [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2284/A1%20-%2015K4JR3B%20(Easy%20Version)/solution.py) |
 
 ### hashing
 
@@ -131,6 +167,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1119A | [Ilya and a Colorful Walk](https://codeforces.com/contest/1119/problem/A) | 1100 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/1119/A%20-%20Ilya%20and%20a%20Colorful%20Walk/solution.txt) |
 | 2185C | [Shifted MEX](https://codeforces.com/contest/2185/problem/C) | 900 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2185/C%20-%20Shifted%20MEX/solution.py) |
 | 2218A | [The 67th Integer Problem](https://codeforces.com/contest/2218/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2218/A%20-%20The%2067th%20Integer%20Problem/solution.txt) |
 | 2254A | [Riptide](https://codeforces.com/contest/2254/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/A%20-%20Riptide/solution.txt) |
@@ -143,6 +180,14 @@
 | 2275A | [In Search of Convenience](https://codeforces.com/contest/2275/problem/A) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2275/A%20-%20In%20Search%20of%20Convenience/solution.txt) |
 | 2275B | [Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2275/B%20-%20Did%20Not%20Go%20to%20Print/solution.txt) |
 | 2276B | [Replace and Compress](https://codeforces.com/contest/2276/problem/B) | 1000 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/B%20-%20Replace%20and%20Compress/solution.txt) |
+| 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.txt) |
+| 2280A | [Are They the Same?](https://codeforces.com/contest/2280/problem/A) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2280/A%20-%20Are%20They%20the%20Same%3F/solution.py) |
+
+### interactive
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2280B | [Secret String Patterns](https://codeforces.com/contest/2280/problem/B) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2280/B%20-%20Secret%20String%20Patterns/solution.py) |
 
 ### math
 
@@ -169,6 +214,8 @@
 | 2274A | [The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2274/A%20-%20The%20Projections%20of%20Paco/solution.txt) |
 | 2276A | [Perfect Sandwiches](https://codeforces.com/contest/2276/problem/A) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/A%20-%20Perfect%20Sandwiches/solution.txt) |
 | 2276C | [Subarrays](https://codeforces.com/contest/2276/problem/C) | 1100 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/C%20-%20Subarrays/solution.txt) |
+| 2283A | [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/A%20-%20Numbers%20on%20the%20Board/solution.txt) |
+| 2284A1 | [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2284/A1%20-%2015K4JR3B%20(Easy%20Version)/solution.py) |
 
 ### number theory
 
@@ -180,6 +227,8 @@
 | 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.txt) |
 | 2267C | [GCD Treasury](https://codeforces.com/contest/2267/problem/C) | 1200 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2267/C%20-%20GCD%20Treasury/solution.txt) |
 | 2276C | [Subarrays](https://codeforces.com/contest/2276/problem/C) | 1100 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/C%20-%20Subarrays/solution.txt) |
+| 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.txt) |
+| 2284A1 | [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2284/A1%20-%2015K4JR3B%20(Easy%20Version)/solution.py) |
 
 ### sortings
 
@@ -189,6 +238,7 @@
 | 2254A | [Riptide](https://codeforces.com/contest/2254/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/A%20-%20Riptide/solution.txt) |
 | 2254C2 | [Marenol (hard version)](https://codeforces.com/contest/2254/problem/C2) | 1200 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/C2%20-%20Marenol%20(hard%20version)/solution.txt) |
 | 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
+| 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.txt) |
 
 ### strings
 
@@ -199,6 +249,7 @@
 | 2266C | [AND, OR, Sort!](https://codeforces.com/contest/2266/problem/C) | 1000 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2266/C%20-%20AND%2C%20OR%2C%20Sort!/solution.txt) |
 | 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.txt) |
 | 2276B | [Replace and Compress](https://codeforces.com/contest/2276/problem/B) | 1000 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/B%20-%20Replace%20and%20Compress/solution.txt) |
+| 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.txt) |
 
 ### two pointers
 
@@ -207,6 +258,7 @@
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/B%20-%20Evanescent/solution.txt) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.py) |
 | 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
+| 2283A | [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/A%20-%20Numbers%20on%20the%20Board/solution.txt) |
 
 ---
 
