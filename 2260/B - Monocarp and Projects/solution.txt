@@ -1,0 +1,12 @@
+for i in range(int(input())):
+    L=[int(i)for i in input().split()]
+    x, y, k = L[0], L[1], L[2]
+    ans=0
+    for i in range(k):
+        if i>y-2*x:
+            ans+=((y+i)%(x+i))*(k-i)
+            break
+        else:
+            rem=(y+i)%(x+i)
+            ans+=rem
+    print(ans)
