@@ -1,0 +1,28 @@
+for i in range(int(input())):
+    n=int(input())
+    x=input()
+    y=input()
+    Lex=[]
+    Ley=[]
+    Lox=[]
+    Loy=[]
+    for i in range(n):
+        if i%2==0:
+            if x[i]=="1":
+                Lex.append(i)
+            if y[i]=="1":
+                Ley.append(i)
+        else:
+            if x[i]=="1":
+                Lox.append(i)
+            if y[i]=="1":
+                Loy.append(i)
+    if len(Lex)==len(Ley) and len(Lox)==len(Loy):
+        s=0
+        for i in Lex:
+            s+=abs(i-Ley.pop(0))
+        for i in Lox:
+            s+=abs(i-Loy.pop(0))
+        print(s//2)
+    else:
+        print(-1)
