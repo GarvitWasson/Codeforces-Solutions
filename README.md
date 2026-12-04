@@ -6,32 +6,34 @@
 
 | Total Problems | Topics |
 |---|---|
-| 60 | 20 |
+| 74 | 22 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (1)
+- [Uncategorized](#uncategorized) (2)
+- [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (1)
-- [brute force](#brute-force) (9)
-- [combinatorics](#combinatorics) (1)
-- [constructive algorithms](#constructive-algorithms) (12)
-- [data structures](#data-structures) (1)
+- [brute force](#brute-force) (10)
+- [combinatorics](#combinatorics) (3)
+- [constructive algorithms](#constructive-algorithms) (14)
+- [data structures](#data-structures) (5)
 - [dfs and similar](#dfs-and-similar) (2)
-- [dp](#dp) (2)
-- [games](#games) (5)
+- [dp](#dp) (3)
+- [dsu](#dsu) (1)
+- [games](#games) (6)
 - [geometry](#geometry) (1)
 - [graphs](#graphs) (1)
-- [greedy](#greedy) (26)
+- [greedy](#greedy) (29)
 - [hashing](#hashing) (1)
-- [implementation](#implementation) (15)
+- [implementation](#implementation) (19)
 - [interactive](#interactive) (1)
-- [math](#math) (23)
-- [number theory](#number-theory) (8)
-- [sortings](#sortings) (5)
-- [strings](#strings) (6)
-- [two pointers](#two-pointers) (4)
+- [math](#math) (31)
+- [number theory](#number-theory) (10)
+- [sortings](#sortings) (7)
+- [strings](#strings) (9)
+- [two pointers](#two-pointers) (5)
 
 ---
 
@@ -40,6 +42,13 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2269C | [K Is Important](https://codeforces.com/contest/2269/problem/C) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2269/C%20-%20K%20Is%20Important/solution.txt) |
+| 2288B1 | [Yukari Yakumo and the Boundary Stones (Easy Version)](https://codeforces.com/contest/2288/problem/B1) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2288/B1%20-%20Yukari%20Yakumo%20and%20the%20Boundary%20Stones%20(Easy%20Version)/solution.txt) |
+
+### binary search
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2289C | [Problem from Ust-Katav](https://codeforces.com/contest/2289/problem/C) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2289/C%20-%20Problem%20from%20Ust-Katav/solution.txt) |
 
 ### bitmasks
 
@@ -60,12 +69,15 @@
 | 2272A | [Maximize One MEX](https://codeforces.com/contest/2272/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2272/A%20-%20Maximize%20One%20MEX/solution.txt) |
 | 2280A | [Are They the Same?](https://codeforces.com/contest/2280/problem/A) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2280/A%20-%20Are%20They%20the%20Same%3F/solution.py) |
 | 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.txt) |
+| 2288A | [Youmu Konpaku and the Duel](https://codeforces.com/contest/2288/problem/A) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2288/A%20-%20Youmu%20Konpaku%20and%20the%20Duel/solution.txt) |
 
 ### combinatorics
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2276D | [Caveman](https://codeforces.com/contest/2276/problem/D) | 1400 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/D%20-%20Caveman/solution.txt) |
+| 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2285/B%20-%20Diverse%20String/solution.py) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.py) |
 
 ### constructive algorithms
 
@@ -83,12 +95,18 @@
 | 2278B | [Stakes and Shapes](https://codeforces.com/contest/2278/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/B%20-%20Stakes%20and%20Shapes/solution.txt) |
 | 2278E | [Swap and Negate](https://codeforces.com/contest/2278/problem/E) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/E%20-%20Swap%20and%20Negate/solution.txt) |
 | 2283C | [Big XOR](https://codeforces.com/contest/2283/problem/C) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/C%20-%20Big%20XOR/solution.py) |
+| 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.py) |
+| 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.cpp) |
 
 ### data structures
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2275B | [Did Not Go to Print](https://codeforces.com/contest/2275/problem/B) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2275/B%20-%20Did%20Not%20Go%20to%20Print/solution.txt) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.py) |
+| 2289B | [Problem from Chebarkul](https://codeforces.com/contest/2289/problem/B) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2289/B%20-%20Problem%20from%20Chebarkul/solution.txt) |
+| 2289C | [Problem from Ust-Katav](https://codeforces.com/contest/2289/problem/C) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2289/C%20-%20Problem%20from%20Ust-Katav/solution.txt) |
+| 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/D%20-%20Letters%20Down/solution.py) |
 
 ### dfs and similar
 
@@ -102,7 +120,14 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2274A | [The Projections of Paco](https://codeforces.com/contest/2274/problem/A) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2274/A%20-%20The%20Projections%20of%20Paco/solution.txt) |
+| 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/E%20-%20Avalanche/solution.py) |
 | 2292D | [Unexpected Precipitation](https://codeforces.com/contest/2292/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2292/D%20-%20Unexpected%20Precipitation/solution.cpp) |
+
+### dsu
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/D%20-%20Letters%20Down/solution.py) |
 
 ### games
 
@@ -112,6 +137,7 @@
 | 2261A | [Hey, It's Me, Souvlakity](https://codeforces.com/contest/2261/problem/A) | 800 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2261/A%20-%20Hey%2C%20It's%20Me%2C%20Souvlakity/solution.txt) |
 | 2263A | [Min Max Game](https://codeforces.com/contest/2263/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2263/A%20-%20Min%20Max%20Game/solution.txt) |
 | 2266B | [Three Piles](https://codeforces.com/contest/2266/problem/B) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2266/B%20-%20Three%20Piles/solution.txt) |
+| 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/E%20-%20Avalanche/solution.py) |
 | 2292D | [Unexpected Precipitation](https://codeforces.com/contest/2292/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2292/D%20-%20Unexpected%20Precipitation/solution.cpp) |
 
 ### geometry
@@ -156,6 +182,9 @@
 | 2278E | [Swap and Negate](https://codeforces.com/contest/2278/problem/E) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/E%20-%20Swap%20and%20Negate/solution.txt) |
 | 2283A | [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/A%20-%20Numbers%20on%20the%20Board/solution.txt) |
 | 2284A1 | [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2284/A1%20-%2015K4JR3B%20(Easy%20Version)/solution.py) |
+| 2284A2 | [15K4JR3B (Hard Version)](https://codeforces.com/contest/2284/problem/A2) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2284/A2%20-%2015K4JR3B%20(Hard%20Version)/solution.py) |
+| 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.cpp) |
+| 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/D%20-%20Letters%20Down/solution.py) |
 
 ### hashing
 
@@ -182,6 +211,10 @@
 | 2276B | [Replace and Compress](https://codeforces.com/contest/2276/problem/B) | 1000 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/B%20-%20Replace%20and%20Compress/solution.txt) |
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.txt) |
 | 2280A | [Are They the Same?](https://codeforces.com/contest/2280/problem/A) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2280/A%20-%20Are%20They%20the%20Same%3F/solution.py) |
+| 2289B | [Problem from Chebarkul](https://codeforces.com/contest/2289/problem/B) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2289/B%20-%20Problem%20from%20Chebarkul/solution.txt) |
+| 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/A%20-%20Three%20Piles/solution.py) |
+| 2290B | [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/B%20-%20Stubborn%20Pen/solution.py) |
+| 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/D%20-%20Letters%20Down/solution.py) |
 
 ### interactive
 
@@ -216,6 +249,14 @@
 | 2276C | [Subarrays](https://codeforces.com/contest/2276/problem/C) | 1100 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/C%20-%20Subarrays/solution.txt) |
 | 2283A | [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/A%20-%20Numbers%20on%20the%20Board/solution.txt) |
 | 2284A1 | [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2284/A1%20-%2015K4JR3B%20(Easy%20Version)/solution.py) |
+| 2284A2 | [15K4JR3B (Hard Version)](https://codeforces.com/contest/2284/problem/A2) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2284/A2%20-%2015K4JR3B%20(Hard%20Version)/solution.py) |
+| 2285A | [Composite Permutation](https://codeforces.com/contest/2285/problem/A) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2285/A%20-%20Composite%20Permutation/solution.py) |
+| 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2285/B%20-%20Diverse%20String/solution.py) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.py) |
+| 2288A | [Youmu Konpaku and the Duel](https://codeforces.com/contest/2288/problem/A) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2288/A%20-%20Youmu%20Konpaku%20and%20the%20Duel/solution.txt) |
+| 2289A | [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2289/A%20-%20Problem%20from%20Dolgoderevenskoye/solution.txt) |
+| 2290A | [Three Piles](https://codeforces.com/contest/2290/problem/A) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/A%20-%20Three%20Piles/solution.py) |
+| 2290E | [Avalanche](https://codeforces.com/contest/2290/problem/E) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/E%20-%20Avalanche/solution.py) |
 
 ### number theory
 
@@ -229,6 +270,8 @@
 | 2276C | [Subarrays](https://codeforces.com/contest/2276/problem/C) | 1100 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/C%20-%20Subarrays/solution.txt) |
 | 2283B | [Rhythmic String](https://codeforces.com/contest/2283/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/B%20-%20Rhythmic%20String/solution.txt) |
 | 2284A1 | [15K4JR3B (Easy Version)](https://codeforces.com/contest/2284/problem/A1) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2284/A1%20-%2015K4JR3B%20(Easy%20Version)/solution.py) |
+| 2284A2 | [15K4JR3B (Hard Version)](https://codeforces.com/contest/2284/problem/A2) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2284/A2%20-%2015K4JR3B%20(Hard%20Version)/solution.py) |
+| 2289A | [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2289/A%20-%20Problem%20from%20Dolgoderevenskoye/solution.txt) |
 
 ### sortings
 
@@ -239,6 +282,8 @@
 | 2254C2 | [Marenol (hard version)](https://codeforces.com/contest/2254/problem/C2) | 1200 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2254/C2%20-%20Marenol%20(hard%20version)/solution.txt) |
 | 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.txt) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.py) |
+| 2290C | [Books on a Shelf](https://codeforces.com/contest/2290/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/C%20-%20Books%20on%20a%20Shelf/solution.cpp) |
 
 ### strings
 
@@ -250,6 +295,9 @@
 | 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.txt) |
 | 2276B | [Replace and Compress](https://codeforces.com/contest/2276/problem/B) | 1000 | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2276/B%20-%20Replace%20and%20Compress/solution.txt) |
 | 2278A | [Fraction and Six](https://codeforces.com/contest/2278/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2278/A%20-%20Fraction%20and%20Six/solution.txt) |
+| 2285B | [Diverse String](https://codeforces.com/contest/2285/problem/B) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2285/B%20-%20Diverse%20String/solution.py) |
+| 2290B | [Stubborn Pen](https://codeforces.com/contest/2290/problem/B) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/B%20-%20Stubborn%20Pen/solution.py) |
+| 2290D | [Letters Down](https://codeforces.com/contest/2290/problem/D) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2290/D%20-%20Letters%20Down/solution.py) |
 
 ### two pointers
 
@@ -259,6 +307,7 @@
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.py) |
 | 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.txt) |
 | 2283A | [Numbers on the Board](https://codeforces.com/contest/2283/problem/A) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2283/A%20-%20Numbers%20on%20the%20Board/solution.txt) |
+| 2285C | [Max Substitution](https://codeforces.com/contest/2285/problem/C) | Unrated | [Python 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2285/C%20-%20Max%20Substitution/solution.py) |
 
 ---
 
