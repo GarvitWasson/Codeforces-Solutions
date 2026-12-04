@@ -1,0 +1,12 @@
+for _ in range(int(input())):
+    n=int(input())
+    y=input().split()
+    m=int(y[0])
+    for i in y:
+        j=int(i)
+        if j<m:
+            m=j
+    if m<n:
+        print(n)
+    else:
+        print(0)
