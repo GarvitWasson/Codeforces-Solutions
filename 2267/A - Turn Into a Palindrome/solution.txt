@@ -1,0 +1,15 @@
+for i in range(int(input())):
+    x=input().split()
+    n=int(x[0])
+    c=x[1]
+    y=input()
+    p=0
+        
+    for i in range(n//2):
+        if y[i]!=y[-1-i]:
+            if y[i]==c or y[-1-i]==c:
+                p+=1
+            else:
+                p+=2
+    print(p)
+        
