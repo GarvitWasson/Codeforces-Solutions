@@ -1,0 +1,14 @@
+for _ in range(int(input())):
+    x=[int(i) for i in input().split()]
+    k=x[1]
+    n=x[0]
+    y=[int(i) for i in input().split()]
+    m=0
+    rem=0
+    while m<n:
+        if m in y and y.count(m) + rem >= k:
+            rem = y.count(m) + rem - k
+            m+=1
+        else:
+            break
+    print(m)
