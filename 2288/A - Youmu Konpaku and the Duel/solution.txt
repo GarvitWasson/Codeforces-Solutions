@@ -1,0 +1,27 @@
+for _ in range(int(input())):
+    x = int(input())
+ 
+    ans = x
+ 
+    for k in range(x):
+        if k >= ans:
+            break
+ 
+        l, r = 1, x
+ 
+        while l < r:
+            a = (l+r)//2
+ 
+            if a <= k:
+                damage = a*(k+1) - a*(a-1)//2
+            else:
+                damage = a + k*(k+1)//2
+ 
+            if damage >= x:
+                r = a
+            else:
+                l = a+1
+ 
+        ans = min(ans, k+l)
+ 
+    print(ans)
