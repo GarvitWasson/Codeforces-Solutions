@@ -1,0 +1,41 @@
+for _ in range(int(input())):
+    n = int(input())
+    L = list(map(int, input().split()))
+ 
+    left = [-1] * n
+    right = [n] * n
+ 
+    st = []
+ 
+    for i in range(n):
+        while st and L[st[-1]] > L[i]:
+            st.pop()
+ 
+        if st:
+            left[i] = st[-1]
+ 
+        st.append(i)
+ 
+    st = []
+ 
+    for i in range(n-1, -1, -1):
+        while st and L[st[-1]] > L[i]:
+            st.pop()
+ 
+        if st:
+            right[i] = st[-1]
+ 
+        st.append(i)
+ 
+    ans = 0
+ 
+    for i in range(n):
+        a = i - left[i] - 1
+        b = right[i] - i - 1
+ 
+        if a == 0 or b == 0:
+            ans += a + b + 1
+        else:
+            ans += 2
+ 
+    print(ans)
