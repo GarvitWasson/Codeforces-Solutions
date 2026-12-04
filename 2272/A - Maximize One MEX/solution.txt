@@ -1,0 +1,17 @@
+for _ in range(int(input())):
+    x=[int(i) for i in input().split()]
+    n=x[0]
+    k=x[1]
+    L=[int(i) for i in input().split()]
+    c=0
+    flag=False
+    k=n-k+1
+    while c<k:
+        if c in L[:k]:
+            c+=1
+        else:
+            print(L.index(max(L[:k]))+1, L.index(c)+1)
+            flag = True
+            break
+    if not flag:
+        print(-1)
