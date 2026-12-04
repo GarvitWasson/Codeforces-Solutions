@@ -1,0 +1,22 @@
+for i in range(int(input())):
+    x=input().split()
+    n=int(x[0])
+    k=int(x[1])
+    if k<n or  k==2*n:
+        print(-1)
+    else:
+        x=2*n - k - 1
+        grid=[]
+        p=1
+        for i in range(n):
+            l=[]
+            for j in range(n):
+                l.append(p)
+                p+=1
+            grid.append(l)
+        for i in range(x):
+            grid[0][i+1], grid[i+1][i+1]=grid[i+1][i+1] , grid[0][i+1]
+        for i in grid:
+            for j in i:
+                print(j, end=" ")
+            print()
