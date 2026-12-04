@@ -1,0 +1,22 @@
+for i in range(int(input())):
+    n=int(input())
+    x=input()
+    L=[]
+    ans=[]
+    for i in range(n):
+        if x[i]=="1":
+            L.append(i+1)
+        elif x[i]=="2":
+            try:
+                L.pop()
+                ans.append(i+1)
+            except:
+                pass
+    for i in L:
+        ans.append(i)
+    print(len(ans))
+    ans.sort()
+    for i in ans:
+        print(i, end=" ")
+    print()
+            
