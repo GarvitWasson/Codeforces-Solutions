@@ -1,0 +1,28 @@
+for _ in range(int(input())):
+    x=[int(i) for i in input().split()]
+    L=[0 for i in range(26)]
+    a=input()
+    b=input()
+    for i in a:
+        L[ord(i) - 97]+=1
+    for i in b:
+        L[ord(i) - 97] -=1
+    flag=True
+    c=0
+    m=[18, 8, 23]
+    flag = True
+    for i in range(len(L)):
+        if i in m:
+            if L[i]!=1:
+                flag = False
+                break
+        else:
+            if L[i]!=0:
+                flag = False
+                break
+    if flag:
+        print("YES")
+    else:
+        print("NO")
+    
+        
