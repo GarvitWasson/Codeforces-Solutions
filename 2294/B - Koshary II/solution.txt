@@ -1,0 +1,8 @@
+for _ in range(int(input())):
+    L=[int(i) for i in input().split()]
+    n=L[0]
+    x=L[1]
+    if n>=(x+x//2) and n<=(3*x - x//2):
+        print("YES")
+    else:
+        print("NO")
