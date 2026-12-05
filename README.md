@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 79 | 22 |
+| 80 | 22 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (4)
+- [Uncategorized](#uncategorized) (5)
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (10)
@@ -45,6 +45,7 @@
 | 2288B1 | [Yukari Yakumo and the Boundary Stones (Easy Version)](https://codeforces.com/contest/2288/problem/B1) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2288/B1%20-%20Yukari%20Yakumo%20and%20the%20Boundary%20Stones%20(Easy%20Version)/solution.txt) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2294/B%20-%20Koshary%20II/solution.txt) |
 | 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.cpp) |
+| 2294D | [Drama](https://codeforces.com/contest/2294/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2294/D%20-%20Drama/solution.cpp) |
 
 ### binary search
 
