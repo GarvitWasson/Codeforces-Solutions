@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 77 | 22 |
+| 79 | 22 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (2)
+- [Uncategorized](#uncategorized) (4)
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (10)
@@ -43,6 +43,8 @@
 |---|---------|------------|----------|
 | 2269C | [K Is Important](https://codeforces.com/contest/2269/problem/C) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2269/C%20-%20K%20Is%20Important/solution.txt) |
 | 2288B1 | [Yukari Yakumo and the Boundary Stones (Easy Version)](https://codeforces.com/contest/2288/problem/B1) | Unrated | [PyPy 3-64](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2288/B1%20-%20Yukari%20Yakumo%20and%20the%20Boundary%20Stones%20(Easy%20Version)/solution.txt) |
+| 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [PyPy 3](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2294/B%20-%20Koshary%20II/solution.txt) |
+| 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/GarvitWasson/Codeforces-Solutions/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.cpp) |
 
 ### binary search
 
